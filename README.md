@@ -1,4 +1,5 @@
-# Jerry's Roblox game notes
+# steps for succsess
+
 
 Notes on my Roblox Studio games and the design lessons I use for every new game.
 The full design playbook is in [steal-a-penguin-playbook.md](steal-a-penguin-playbook.md).
